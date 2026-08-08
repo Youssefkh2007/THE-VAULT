@@ -1,0 +1,2599 @@
+/* =========================================================
+   THE VAULT
+   7NASH — PREMIUM GAMING LINK HUB
+   BLACK / TOXIC NEON GREEN
+   ========================================================= */
+
+
+/* =========================================================
+   VARIABLES
+   ========================================================= */
+
+:root{
+
+    --black:#000000;
+
+    --bg:#020402;
+
+    --bg-2:#050905;
+
+    --bg-3:#091309;
+
+    --green:#7CFF00;
+
+    --green-light:#B9FF70;
+
+    --green-dark:#2D8900;
+
+    --green-dim:#3CA600;
+
+    --white:#F4FFF1;
+
+    --text:#D8E5D4;
+
+    --muted:#7C8979;
+
+    --border:rgba(124,255,0,.14);
+
+    --border-hover:rgba(124,255,0,.48);
+
+    --glow:rgba(124,255,0,.35);
+
+    --glow-heavy:rgba(124,255,0,.65);
+
+}
+
+
+/* =========================================================
+   RESET
+   ========================================================= */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+body{
+
+    min-height:100vh;
+
+    background:#020402;
+
+    color:var(--white);
+
+    font-family:
+        "Inter",
+        Arial,
+        sans-serif;
+
+    overflow-x:hidden;
+
+}
+
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+
+button,
+a{
+
+    -webkit-tap-highlight-color:
+        transparent;
+
+}
+
+
+::selection{
+
+    background:var(--green);
+
+    color:#000;
+
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+
+::-webkit-scrollbar-track{
+
+    background:#000;
+
+}
+
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--green-dark);
+
+    border-radius:20px;
+
+}
+
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--green);
+
+}
+
+
+/* =========================================================
+   BACKGROUND
+   ========================================================= */
+
+.bg{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-10;
+
+    overflow:hidden;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 0%,
+            #0d1d0b 0%,
+            #061006 27%,
+            #020402 58%,
+            #000000 100%
+        );
+
+}
+
+
+.bg-grid{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+        linear-gradient(
+            rgba(124,255,0,.035) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(124,255,0,.035) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        70px 70px;
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            black,
+            transparent 85%
+        );
+
+}
+
+
+.bg-glow{
+
+    position:absolute;
+
+    width:700px;
+
+    height:700px;
+
+    border-radius:50%;
+
+    filter:blur(100px);
+
+    opacity:.12;
+
+}
+
+
+.bg-glow-1{
+
+    top:-350px;
+
+    left:50%;
+
+    transform:
+        translateX(-50%);
+
+    background:
+        var(--green);
+
+}
+
+
+.bg-glow-2{
+
+    right:-450px;
+
+    top:35%;
+
+    background:
+        var(--green-dark);
+
+}
+
+
+.noise{
+
+    position:absolute;
+
+    inset:0;
+
+    opacity:.025;
+
+    background-image:
+
+        url(
+            "data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E"
+        );
+
+    pointer-events:none;
+
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:88px;
+
+    padding:
+        0 6%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    z-index:1000;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            rgba(0,4,0,.96),
+            rgba(0,4,0,.72),
+            transparent
+        );
+
+    backdrop-filter:
+        blur(14px);
+
+    border-bottom:
+        1px solid
+        rgba(124,255,0,.07);
+
+}
+
+
+/* =========================================================
+   BRAND
+   ========================================================= */
+
+.brand{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+
+.brand img{
+
+    width:115px;
+
+    height:auto;
+
+    display:block;
+
+    filter:
+
+        drop-shadow(
+            0 0 8px
+            rgba(124,255,0,.3)
+        );
+
+    transition:
+        .35s ease;
+
+}
+
+
+.brand:hover img{
+
+    transform:
+        scale(1.06);
+
+    filter:
+
+        drop-shadow(
+            0 0 18px
+            rgba(124,255,0,.55)
+        );
+
+}
+
+
+/* =========================================================
+   NAV
+   ========================================================= */
+
+.nav{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:38px;
+
+}
+
+
+.nav-link{
+
+    position:relative;
+
+    color:#AEBBAA;
+
+    font-size:10px;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+    transition:.3s ease;
+
+}
+
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-10px;
+
+    width:0;
+
+    height:2px;
+
+    transform:
+        translateX(-50%);
+
+    background:
+        var(--green);
+
+    box-shadow:
+        0 0 10px
+        var(--glow);
+
+    transition:.3s ease;
+
+}
+
+
+.nav-link:hover,
+.nav-link.active{
+
+    color:var(--green);
+
+}
+
+
+.nav-link:hover::after,
+.nav-link.active::after{
+
+    width:100%;
+
+}
+
+
+/* =========================================================
+   HEADER STATUS
+   ========================================================= */
+
+.header-status{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#647060;
+
+    font-size:8px;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+}
+
+
+.live-dot{
+
+    width:6px;
+
+    height:6px;
+
+    border-radius:50%;
+
+    background:var(--green);
+
+    box-shadow:
+
+        0 0 8px
+        var(--green),
+
+        0 0 18px
+        var(--green);
+
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.hero{
+
+    position:relative;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:
+        130px 6%
+        100px;
+
+    text-align:center;
+
+    overflow:hidden;
+
+}
+
+
+/* =========================================================
+   HERO LINES
+   ========================================================= */
+
+.hero-lines{
+
+    position:absolute;
+
+    left:50%;
+
+    top:0;
+
+    transform:
+        translateX(-50%);
+
+    width:1px;
+
+    height:100%;
+
+    opacity:.12;
+
+    background:
+        linear-gradient(
+            to bottom,
+            transparent,
+            var(--green),
+            transparent
+        );
+
+}
+
+
+.hero-lines span{
+
+    position:absolute;
+
+    width:100vw;
+
+    height:1px;
+
+    left:50%;
+
+    transform:
+        translateX(-50%);
+
+    background:
+        var(--green);
+
+}
+
+
+.hero-lines span:nth-child(1){
+
+    top:30%;
+
+}
+
+
+.hero-lines span:nth-child(2){
+
+    top:70%;
+
+}
+
+
+.hero-lines span:nth-child(3){
+
+    top:50%;
+
+    opacity:.25;
+
+}
+
+
+/* =========================================================
+   HERO CONTENT
+   ========================================================= */
+
+.hero-content{
+
+    position:relative;
+
+    z-index:3;
+
+    width:100%;
+
+    max-width:1000px;
+
+}
+
+
+/* =========================================================
+   SYSTEM BADGE
+   ========================================================= */
+
+.system-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:
+        9px 14px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:50px;
+
+    background:
+        rgba(3,12,3,.65);
+
+    color:#81917D;
+
+    font-size:8px;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+    backdrop-filter:
+        blur(10px);
+
+}
+
+
+.pulse{
+
+    width:6px;
+
+    height:6px;
+
+    border-radius:50%;
+
+    background:var(--green);
+
+    box-shadow:
+
+        0 0 7px
+        var(--green),
+
+        0 0 18px
+        var(--green);
+
+}
+
+
+.badge-line{
+
+    width:20px;
+
+    height:1px;
+
+    background:
+        var(--border-hover);
+
+}
+
+
+/* =========================================================
+   HERO TITLE
+   ========================================================= */
+
+.hero h1{
+
+    margin-top:28px;
+
+    font-size:
+        clamp(
+            58px,
+            9.5vw,
+            135px
+        );
+
+    line-height:.83;
+
+    font-weight:900;
+
+    letter-spacing:-7px;
+
+    text-transform:uppercase;
+
+}
+
+
+.hero h1 span{
+
+    display:block;
+
+    color:var(--green);
+
+    text-shadow:
+
+        0 0 10px
+        rgba(124,255,0,.65),
+
+        0 0 35px
+        rgba(124,255,0,.35),
+
+        0 0 90px
+        rgba(124,255,0,.12);
+
+}
+
+
+/* =========================================================
+   HERO DESCRIPTION
+   ========================================================= */
+
+.hero-description{
+
+    max-width:620px;
+
+    margin:
+        35px auto 0;
+
+    color:#788676;
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+
+.hero-description strong{
+
+    color:var(--green);
+
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:14px;
+
+    margin-top:35px;
+
+}
+
+
+/* =========================================================
+   BUTTON BASE
+   ========================================================= */
+
+.btn{
+
+    position:relative;
+
+    min-height:52px;
+
+    padding:
+        0 20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:13px;
+
+    border-radius:8px;
+
+    font-size:9px;
+
+    font-weight:900;
+
+    letter-spacing:1.7px;
+
+    overflow:hidden;
+
+    transition:
+        .35s ease;
+
+}
+
+
+.btn-icon{
+
+    width:28px;
+
+    height:28px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:6px;
+
+}
+
+
+.btn-arrow{
+
+    font-size:17px;
+
+    transition:.3s ease;
+
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+   ========================================================= */
+
+.btn-primary{
+
+    color:#020402;
+
+    background:
+        var(--green);
+
+    border:
+        1px solid
+        var(--green);
+
+    box-shadow:
+
+        0 0 20px
+        rgba(124,255,0,.22);
+
+}
+
+
+.btn-primary .btn-icon{
+
+    background:
+        rgba(0,0,0,.13);
+
+}
+
+
+.btn-primary:hover{
+
+    transform:
+        translateY(-4px);
+
+    background:
+        var(--green-light);
+
+    box-shadow:
+
+        0 0 25px
+        rgba(124,255,0,.5),
+
+        0 0 60px
+        rgba(124,255,0,.15);
+
+}
+
+
+.btn-primary:hover .btn-arrow{
+
+    transform:
+        translateX(5px);
+
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+   ========================================================= */
+
+.btn-secondary{
+
+    color:var(--white);
+
+    background:
+        rgba(8,18,8,.7);
+
+    border:
+        1px solid
+        var(--border);
+
+    backdrop-filter:
+        blur(10px);
+
+}
+
+
+.btn-secondary .btn-icon{
+
+    color:var(--green);
+
+    background:
+        rgba(124,255,0,.08);
+
+}
+
+
+.btn-secondary:hover{
+
+    transform:
+        translateY(-4px);
+
+    color:var(--green);
+
+    border-color:
+        var(--border-hover);
+
+    background:
+        rgba(10,24,10,.9);
+
+    box-shadow:
+
+        0 0 25px
+        rgba(124,255,0,.08);
+
+}
+
+
+/* =========================================================
+   HERO STATS
+   ========================================================= */
+
+.hero-stats{
+
+    margin:
+        55px auto 0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:30px;
+
+}
+
+
+.stat{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:5px;
+
+}
+
+
+.stat-number{
+
+    color:var(--green);
+
+    font-size:13px;
+
+    font-weight:900;
+
+    letter-spacing:1px;
+
+}
+
+
+.stat-label{
+
+    color:#566253;
+
+    font-size:7px;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+}
+
+
+.stat-line{
+
+    width:1px;
+
+    height:30px;
+
+    background:
+        var(--border);
+
+}
+
+
+/* =========================================================
+   HERO SIDE
+   ========================================================= */
+
+.hero-side{
+
+    position:absolute;
+
+    right:3%;
+
+    bottom:25%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:18px;
+
+    color:#52604F;
+
+    font-size:7px;
+
+    letter-spacing:3px;
+
+    writing-mode:
+        vertical-rl;
+
+}
+
+
+.side-line{
+
+    width:1px;
+
+    height:80px;
+
+    background:
+
+        linear-gradient(
+            to bottom,
+            transparent,
+            var(--green)
+        );
+
+}
+
+
+/* =========================================================
+   SCROLL INDICATOR
+   ========================================================= */
+
+.scroll-indicator{
+
+    position:absolute;
+
+    bottom:30px;
+
+    left:50%;
+
+    transform:
+        translateX(-50%);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:#4D594B;
+
+    font-size:7px;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+}
+
+
+.scroll-line{
+
+    width:35px;
+
+    height:1px;
+
+    background:
+        var(--green);
+
+    box-shadow:
+        0 0 7px
+        var(--glow);
+
+}
+
+
+/* =========================================================
+   VAULT
+   ========================================================= */
+
+.vault{
+
+    position:relative;
+
+    padding:
+        130px 6%
+        150px;
+
+}
+
+
+.section-top{
+
+    max-width:1200px;
+
+    margin:
+        0 auto 60px;
+
+    display:flex;
+
+    align-items:end;
+
+    justify-content:space-between;
+
+}
+
+
+.eyebrow{
+
+    display:block;
+
+    margin-bottom:14px;
+
+    color:var(--green);
+
+    font-size:8px;
+
+    font-weight:900;
+
+    letter-spacing:3px;
+
+}
+
+
+.section-top h2{
+
+    font-size:
+        clamp(
+            42px,
+            6vw,
+            78px
+        );
+
+    line-height:.9;
+
+    letter-spacing:-4px;
+
+    text-transform:uppercase;
+
+}
+
+
+.section-top h2 span{
+
+    color:var(--green);
+
+}
+
+
+.section-top > p{
+
+    max-width:240px;
+
+    color:#657260;
+
+    font-size:11px;
+
+    line-height:1.7;
+
+    text-align:right;
+
+}
+
+
+/* =========================================================
+   SOCIAL GRID
+   ========================================================= */
+
+.social-grid{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:15px;
+
+}
+
+
+/* =========================================================
+   SOCIAL CARD
+   ========================================================= */
+
+.social-card{
+
+    position:relative;
+
+    min-height:360px;
+
+    padding:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    overflow:hidden;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:12px;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            rgba(9,20,9,.72),
+            rgba(2,6,2,.92)
+        );
+
+    transition:
+        transform .4s ease,
+        border-color .4s ease,
+        box-shadow .4s ease;
+
+}
+
+
+.social-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:1px;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            transparent,
+            var(--green),
+            transparent
+        );
+
+    opacity:.5;
+
+}
+
+
+.social-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+
+    height:220px;
+
+    right:-120px;
+
+    bottom:-120px;
+
+    border-radius:50%;
+
+    background:
+        var(--green);
+
+    filter:
+        blur(100px);
+
+    opacity:.08;
+
+    transition:
+        .5s ease;
+
+}
+
+
+.social-card:hover{
+
+    transform:
+        translateY(-8px);
+
+    border-color:
+        var(--border-hover);
+
+    box-shadow:
+
+        0 25px 60px
+        rgba(0,0,0,.45),
+
+        0 0 30px
+        rgba(124,255,0,.08);
+
+}
+
+
+.social-card:hover::after{
+
+    opacity:.18;
+
+    transform:
+        scale(1.4);
+
+}
+
+
+/* =========================================================
+   CARD TOP
+   ========================================================= */
+
+.card-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+.card-index{
+
+    color:#536150;
+
+    font-size:8px;
+
+    font-weight:900;
+
+    letter-spacing:2px;
+
+}
+
+
+.card-status{
+
+    padding:
+        5px 8px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:4px;
+
+    color:#63715F;
+
+    font-size:6px;
+
+    font-weight:900;
+
+    letter-spacing:1.5px;
+
+}
+
+
+/* =========================================================
+   SOCIAL ICON
+   ========================================================= */
+
+.social-icon{
+
+    width:65px;
+
+    height:65px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:
+        1px solid
+        rgba(124,255,0,.25);
+
+    border-radius:14px;
+
+    color:var(--green);
+
+    background:
+        rgba(124,255,0,.055);
+
+    font-size:30px;
+
+    box-shadow:
+        inset 0 0 25px
+        rgba(124,255,0,.025);
+
+    transition:
+        .4s ease;
+
+}
+
+
+.social-card:hover .social-icon{
+
+    transform:
+        scale(1.08)
+        rotate(-3deg);
+
+    color:var(--green-light);
+
+    border-color:
+        rgba(124,255,0,.55);
+
+    box-shadow:
+
+        0 0 25px
+        rgba(124,255,0,.15),
+
+        inset 0 0 25px
+        rgba(124,255,0,.05);
+
+}
+
+
+/* =========================================================
+   KICK ICON
+   ========================================================= */
+
+.kick-icon{
+
+    font-size:31px;
+
+    font-weight:900;
+
+    font-style:italic;
+
+    font-family:Arial,sans-serif;
+
+}
+
+
+/* =========================================================
+   CARD INFO
+   ========================================================= */
+
+.card-info h3{
+
+    margin-bottom:9px;
+
+    color:var(--white);
+
+    font-size:22px;
+
+    font-weight:900;
+
+    letter-spacing:-.5px;
+
+}
+
+
+.card-info p{
+
+    max-width:260px;
+
+    color:#687566;
+
+    font-size:11px;
+
+    line-height:1.7;
+
+}
+
+
+/* =========================================================
+   CARD BOTTOM
+   ========================================================= */
+
+.card-bottom{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding-top:18px;
+
+    border-top:
+        1px solid
+        rgba(124,255,0,.07);
+
+    color:#71806D;
+
+    font-size:7px;
+
+    font-weight:900;
+
+    letter-spacing:2px;
+
+}
+
+
+.card-arrow{
+
+    color:var(--green);
+
+    font-size:18px;
+
+    transition:
+        .3s ease;
+
+}
+
+
+.social-card:hover .card-arrow{
+
+    transform:
+        translate(4px,-4px);
+
+}
+
+
+/* =========================================================
+   IDENTITY
+   ========================================================= */
+
+.identity{
+
+    padding:
+        20px 6%
+        160px;
+
+}
+
+
+.identity-box{
+
+    position:relative;
+
+    max-width:1000px;
+
+    margin:auto;
+
+    padding:
+        90px 30px;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:18px;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(124,255,0,.08),
+            transparent 60%
+        ),
+
+        rgba(4,10,4,.7);
+
+}
+
+
+.identity-glow{
+
+    position:absolute;
+
+    left:50%;
+
+    top:-250px;
+
+    width:500px;
+
+    height:500px;
+
+    transform:
+        translateX(-50%);
+
+    border-radius:50%;
+
+    background:
+        var(--green);
+
+    filter:
+        blur(160px);
+
+    opacity:.07;
+
+}
+
+
+.identity-box h2{
+
+    position:relative;
+
+    font-size:
+        clamp(
+            38px,
+            5vw,
+            65px
+        );
+
+    line-height:1;
+
+    letter-spacing:-3px;
+
+}
+
+
+.identity-box h2 span{
+
+    display:block;
+
+    color:var(--green);
+
+    text-shadow:
+        0 0 30px
+        rgba(124,255,0,.2);
+
+}
+
+
+.identity-box p{
+
+    position:relative;
+
+    max-width:520px;
+
+    margin:
+        25px auto;
+
+    color:#6B7868;
+
+    font-size:12px;
+
+    line-height:1.8;
+
+}
+
+
+.identity-logo{
+
+    position:relative;
+
+    margin-top:35px;
+
+}
+
+
+.identity-logo img{
+
+    width:120px;
+
+    max-width:35vw;
+
+    filter:
+
+        drop-shadow(
+            0 0 15px
+            rgba(124,255,0,.35)
+        );
+
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+footer{
+
+    min-height:90px;
+
+    padding:
+        20px 6%;
+
+    display:grid;
+
+    grid-template-columns:
+        1fr auto 1fr;
+
+    align-items:center;
+
+    border-top:
+        1px solid
+        rgba(124,255,0,.07);
+
+    background:
+        #010201;
+
+}
+
+
+.footer-brand img{
+
+    width:80px;
+
+    display:block;
+
+    filter:
+        drop-shadow(
+            0 0 8px
+            rgba(124,255,0,.2)
+        );
+
+}
+
+
+.footer-center{
+
+    color:#4E5A4B;
+
+    font-size:8px;
+
+    font-weight:800;
+
+    letter-spacing:3px;
+
+}
+
+
+.footer-center span{
+
+    color:var(--green);
+
+    margin:0 8px;
+
+}
+
+
+.footer-right{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:flex-end;
+
+    gap:8px;
+
+    color:#566353;
+
+    font-size:7px;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+}
+
+
+.footer-dot{
+
+    width:5px;
+
+    height:5px;
+
+    border-radius:50%;
+
+    background:var(--green);
+
+    box-shadow:
+        0 0 8px
+        var(--green);
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media(max-width:950px){
+
+    .social-grid{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+
+    .header-status{
+
+        display:none;
+
+    }
+
+
+    .hero-side{
+
+        display:none;
+
+    }
+
+}
+
+
+@media(max-width:700px){
+
+    .header{
+
+        height:75px;
+
+        padding:
+            0 5%;
+
+    }
+
+
+    .brand img{
+
+        width:90px;
+
+    }
+
+
+    .nav{
+
+        gap:18px;
+
+    }
+
+
+    .nav-link{
+
+        font-size:8px;
+
+    }
+
+
+    .hero{
+
+        padding:
+            120px 5%
+            90px;
+
+    }
+
+
+    .hero h1{
+
+        font-size:
+            clamp(
+                48px,
+                14vw,
+                75px
+            );
+
+        letter-spacing:-4px;
+
+    }
+
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+
+    .btn{
+
+        width:230px;
+
+        justify-content:center;
+
+    }
+
+
+    .hero-stats{
+
+        gap:15px;
+
+    }
+
+
+    .stat-line{
+
+        height:25px;
+
+    }
+
+
+    .vault{
+
+        padding:
+            100px 5%;
+
+    }
+
+
+    .section-top{
+
+        display:block;
+
+    }
+
+
+    .section-top > p{
+
+        margin-top:20px;
+
+        text-align:left;
+
+    }
+
+
+    .social-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .social-card{
+
+        min-height:320px;
+
+    }
+
+
+    .identity{
+
+        padding:
+            20px 5%
+            100px;
+
+    }
+
+
+    footer{
+
+        display:flex;
+
+        flex-direction:column;
+
+        gap:18px;
+
+        text-align:center;
+
+    }
+
+
+    .footer-right{
+
+        justify-content:center;
+
+    }
+
+}
+
+
+@media(max-width:430px){
+
+    .nav-link:nth-child(3){
+
+        display:none;
+
+    }
+
+
+    .system-badge{
+
+        font-size:7px;
+
+    }
+
+
+    .hero-description{
+
+        font-size:12px;
+
+    }
+
+
+    .hero-stats{
+
+        transform:
+            scale(.9);
+
+    }
+
+}
+/* =========================================================
+   MINECRAFT × DISCORD HYBRID CARD
+========================================================= */
+
+.minecraft{
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(7,25,7,.85),
+            rgba(2,7,2,.95)
+        );
+
+}
+
+
+/* =========================================================
+   HYBRID ICON
+========================================================= */
+
+.hybrid-icon{
+
+    position:relative;
+
+    width:72px;
+    height:72px;
+
+    display:flex;
+
+    overflow:hidden;
+
+    border-radius:16px;
+
+    border:
+        1px solid
+        rgba(124,255,0,.35);
+
+    background:#050905;
+
+    box-shadow:
+
+        0 0 20px
+        rgba(124,255,0,.08),
+
+        inset 0 0 20px
+        rgba(124,255,0,.04);
+
+    transition:.4s ease;
+
+}
+
+
+/* =========================================================
+   BOTH HALVES
+========================================================= */
+
+.hybrid-half{
+
+    width:50%;
+    height:100%;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    font-size:25px;
+
+    transition:.4s ease;
+
+}
+
+
+/* =========================================================
+   DISCORD
+========================================================= */
+
+.discord-half{
+
+    color:#ffffff;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #5865F2,
+            #414bb5
+        );
+
+}
+
+
+/* =========================================================
+   MINECRAFT
+========================================================= */
+
+.minecraft-half{
+
+    color:#8dff70;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #163516,
+            #071007
+        );
+
+}
+
+
+/* =========================================================
+   NEON DIVIDER
+========================================================= */
+
+.hybrid-divider{
+
+    position:absolute;
+
+    top:0;
+    bottom:0;
+
+    left:50%;
+
+    width:2px;
+
+    transform:
+        translateX(-50%);
+
+    background:
+        #7CFF00;
+
+    box-shadow:
+
+        0 0 7px
+        #7CFF00,
+
+        0 0 18px
+        rgba(124,255,0,.7);
+
+    z-index:3;
+
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.minecraft:hover .hybrid-icon{
+
+    transform:
+        scale(1.08)
+        rotate(-2deg);
+
+    border-color:
+        rgba(124,255,0,.8);
+
+    box-shadow:
+
+        0 0 25px
+        rgba(124,255,0,.25),
+
+        0 0 55px
+        rgba(124,255,0,.08);
+
+}
+
+
+/* =========================================================
+   MINECRAFT × DISCORD
+   THE VAULT — NEON GREEN EDITION
+========================================================= */
+
+
+/* =========================================================
+   MINECRAFT CARD
+========================================================= */
+
+.social-card.minecraft{
+
+    position:relative;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            rgba(8,25,8,.92),
+            rgba(2,8,2,.97)
+        );
+
+}
+
+
+/* =========================================================
+   CARD GREEN GLOW
+========================================================= */
+
+.social-card.minecraft::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+    height:220px;
+
+    right:-120px;
+    bottom:-120px;
+
+    border-radius:50%;
+
+    background:#7CFF00;
+
+    filter:blur(100px);
+
+    opacity:.07;
+
+    pointer-events:none;
+
+    transition:.5s ease;
+
+}
+
+
+.social-card.minecraft:hover::after{
+
+    opacity:.18;
+
+    transform:scale(1.35);
+
+}
+
+
+/* =========================================================
+   HYBRID ICON CONTAINER
+========================================================= */
+
+.hybrid-icon{
+
+    position:relative;
+
+    width:72px;
+    height:72px;
+
+    display:flex;
+
+    overflow:hidden;
+
+    border-radius:16px;
+
+    border:
+        1px solid
+        rgba(124,255,0,.4);
+
+    background:#030603;
+
+    box-shadow:
+
+        0 0 15px
+        rgba(124,255,0,.08),
+
+        inset 0 0 18px
+        rgba(124,255,0,.04);
+
+    transition:
+
+        transform .4s ease,
+        border-color .4s ease,
+        box-shadow .4s ease;
+
+}
+
+
+/* =========================================================
+   BOTH SIDES
+========================================================= */
+
+.hybrid-half{
+
+    width:50%;
+    height:100%;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    transition:
+
+        background .4s ease,
+        color .4s ease,
+        transform .4s ease;
+
+}
+
+
+/* =========================================================
+   DISCORD SIDE
+   NO PURPLE
+   NO BLUE
+========================================================= */
+
+.discord-half{
+
+    color:#BFFF9A;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #163D16 0%,
+            #0C270C 50%,
+            #061406 100%
+        );
+
+    box-shadow:
+
+        inset -8px 0 20px
+        rgba(124,255,0,.08);
+
+}
+
+
+.discord-half i{
+
+    font-size:27px;
+
+    filter:
+
+        drop-shadow(
+            0 0 7px
+            rgba(124,255,0,.2)
+        );
+
+}
+
+
+/* =========================================================
+   MINECRAFT SIDE
+========================================================= */
+
+.minecraft-half{
+
+    color:#7CFF00;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #183F18 0%,
+            #0C290C 50%,
+            #061406 100%
+        );
+
+    box-shadow:
+
+        inset 8px 0 20px
+        rgba(124,255,0,.08);
+
+}
+
+
+.minecraft-half i{
+
+    font-size:27px;
+
+    filter:
+
+        drop-shadow(
+            0 0 8px
+            rgba(124,255,0,.4)
+        );
+
+}
+
+
+/* =========================================================
+   CENTER NEON DIVIDER
+========================================================= */
+
+.hybrid-divider{
+
+    position:absolute;
+
+    top:0;
+    bottom:0;
+
+    left:50%;
+
+    width:2px;
+
+    transform:
+        translateX(-50%);
+
+    background:#7CFF00;
+
+    box-shadow:
+
+        0 0 6px
+        #7CFF00,
+
+        0 0 14px
+        rgba(124,255,0,.8),
+
+        0 0 28px
+        rgba(124,255,0,.35);
+
+    z-index:5;
+
+}
+
+
+/* =========================================================
+   ICON HOVER
+========================================================= */
+
+.social-card.minecraft:hover
+.hybrid-icon{
+
+    transform:
+        translateY(-3px)
+        scale(1.08)
+        rotate(-2deg);
+
+    border-color:
+
+        rgba(124,255,0,.85);
+
+    box-shadow:
+
+        0 0 20px
+        rgba(124,255,0,.18),
+
+        0 0 45px
+        rgba(124,255,0,.08),
+
+        inset 0 0 20px
+        rgba(124,255,0,.06);
+
+}
+
+
+/* =========================================================
+   DISCORD HOVER
+========================================================= */
+
+.social-card.minecraft:hover
+.discord-half{
+
+    color:#E5FFD8;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #205B20 0%,
+            #103A10 50%,
+            #081C08 100%
+        );
+
+}
+
+
+/* =========================================================
+   MINECRAFT HOVER
+========================================================= */
+
+.social-card.minecraft:hover
+.minecraft-half{
+
+    color:#B9FF70;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #205B20 0%,
+            #103A10 50%,
+            #081C08 100%
+        );
+
+}
+
+
+/* =========================================================
+   DIVIDER HOVER
+========================================================= */
+
+.social-card.minecraft:hover
+.hybrid-divider{
+
+    background:#B9FF70;
+
+    box-shadow:
+
+        0 0 8px
+        #7CFF00,
+
+        0 0 18px
+        #7CFF00,
+
+        0 0 35px
+        rgba(124,255,0,.8);
+
+}
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.social-card.minecraft:hover
+.card-info h3{
+
+    color:#F4FFF1;
+
+}
+
+
+/* =========================================================
+   CARD STATUS
+========================================================= */
+
+.social-card.minecraft:hover
+.card-status{
+
+    color:#9AFF70;
+
+    border-color:
+        rgba(124,255,0,.35);
+
+    box-shadow:
+
+        0 0 10px
+        rgba(124,255,0,.05);
+
+}
+
+
+/* =========================================================
+   CARD ARROW
+========================================================= */
+
+.social-card.minecraft:hover
+.card-arrow{
+
+    color:#7CFF00;
+
+    text-shadow:
+
+        0 0 10px
+        rgba(124,255,0,.7);
+
+    transform:
+        translate(4px,-4px);
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:700px){
+
+    .hybrid-icon{
+
+        width:68px;
+        height:68px;
+
+    }
+
+
+    .discord-half i,
+    .minecraft-half i{
+
+        font-size:24px;
+
+    }
+
+}

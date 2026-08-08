@@ -1,0 +1,97 @@
+#terminal{
+
+    min-height:500px;
+
+}
+
+
+
+.terminal-box{
+
+
+    background:#000;
+
+    border:1px solid #d4af37;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    font-family:monospace;
+
+    color:#d4af37;
+
+    box-shadow:
+
+    0 0 30px rgba(212,175,55,.2);
+
+
+    min-height:250px;
+
+
+}
+
+
+
+.terminal-box::before{
+
+
+    content:"ROOT@THE-VAULT:~$";
+
+
+    display:block;
+
+
+    color:#777;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+#terminalText{
+
+
+    line-height:2;
+
+    white-space:pre-line;
+
+
+}
+
+
+
+.cursor{
+
+
+    display:inline-block;
+
+    width:10px;
+
+    height:18px;
+
+
+    background:#d4af37;
+
+
+    animation:blink .8s infinite;
+
+
+}
+
+
+
+@keyframes blink{
+
+
+    50%{
+
+        opacity:0;
+
+    }
+
+
+}

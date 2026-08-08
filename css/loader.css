@@ -1,0 +1,91 @@
+#loader{
+
+    position:fixed;
+    inset:0;
+
+    background:#000;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+
+.vault-loader{
+
+    text-align:center;
+
+    animation:pulse 2s infinite;
+
+}
+
+
+
+.vault-loader span{
+
+    display:block;
+
+    color:#777;
+
+    letter-spacing:5px;
+
+    font-size:14px;
+
+}
+
+
+
+.vault-loader h1{
+
+    margin-top:20px;
+
+    font-size:60px;
+
+    color:#d4af37;
+
+    letter-spacing:10px;
+
+}
+
+
+
+@keyframes pulse{
+
+    0%,100%{
+
+        opacity:.5;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+}
+
+
+
+.loader-hide{
+
+    animation:hideLoader 1s forwards;
+
+}
+
+
+
+@keyframes hideLoader{
+
+    to{
+
+        opacity:0;
+
+        visibility:hidden;
+
+    }
+
+}

@@ -1,0 +1,132 @@
+.cards{
+
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+
+}
+
+
+
+
+.card{
+
+
+    background:
+
+    rgba(255,255,255,.05);
+
+
+    border:1px solid rgba(212,175,55,.3);
+
+
+    padding:40px;
+
+
+    border-radius:20px;
+
+
+    backdrop-filter:blur(15px);
+
+
+    transition:.5s;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+.card:hover{
+
+
+    transform:
+
+    translateY(-15px)
+    scale(1.03);
+
+
+    border-color:#d4af37;
+
+
+    box-shadow:
+
+    0 0 40px rgba(212,175,55,.3);
+
+
+}
+
+
+
+.card h3{
+
+
+    color:#d4af37;
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+.card p{
+
+
+    color:#aaa;
+
+}
+.card{
+
+
+transform-style:preserve-3d;
+
+
+perspective:1000px;
+
+
+}
+
+
+
+.card:hover h3{
+
+
+transform:
+
+translateZ(40px);
+
+
+}
+
+
+
+.card:hover p{
+
+
+transform:
+
+translateZ(20px);
+
+
+}
+
+
+
+.card h3,
+
+.card p{
+
+
+transition:.5s;
+
+
+}
